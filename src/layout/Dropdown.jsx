@@ -47,6 +47,8 @@ export default function Dropdown() {
   // for real
   useEffect(() => {
     const handleClickOutside = (e) => {
+      // if click outside dropdown, close the dropdown
+      // e.target is the clicked element, for example, if you click at dropdown, e.target is the dropdown element (tag img in this case)
       // console.log(e.target);
       if (!dropDownEl.current.contains(e.target)) {
         setIsOpen(false);
